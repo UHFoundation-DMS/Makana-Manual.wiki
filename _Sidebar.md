@@ -1,7 +1,10 @@
-[Introduction]
+[Introduction](https://github.com/UHFoundation-DMS/Manual-Pages/blob/main/Introduction)
+
 ---
-[Navigation]
+[Navigation](https://github.com/UHFoundation-DMS/Manual-Pages/blob/main/Navigation)
+
 ---
-[Projects]
+[Projects](https://github.com/UHFoundation-DMS/Manual-Pages/blob/main/Projects)
+
 ---
-[Scripts]
+[Scripts](https://github.com/UHFoundation-DMS/Manual-Pages/blob/main/Scripts)
